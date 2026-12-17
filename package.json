@@ -36,7 +36,7 @@
     "nextjs-toploader": "^1.6.12",
     "prisma": "^5.15.0",
     "react": "^18",
-    "react-day-picker": "^8.10.1",
+    "react-day-picker": "^8.10.2",
     "react-dom": "^18",
     "react-hook-form": "^7.91.0",
     "stripe": "^15.12.0",
