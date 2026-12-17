@@ -9,6 +9,12 @@ updates:
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
+    # The prisma CLI and @prisma/client must move together or `prisma generate` fails
+    groups:
+      prisma:
+        patterns:
+          - "prisma"
+          - "@prisma/*"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
